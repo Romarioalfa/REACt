@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "nome": "Vini Jr na selecao",
+      "email": "vini@gmail.com",
+      "id": 4
+    },
+    {
+      "nome": "Rogerio",
+      "email": "rogerio@gmail.com",
+      "id": 5
+    },
+    {
+      "nome": "Rossi",
+      "email": "rossi@gmail.com",
+      "id": 6
+    },
+    {
+      "email": "romario@gmail.com",
+      "password": "$2a$10$13TOGr/DJt2Y2gdsHyX/Ye9KveVWpgS1wlQncevx.kX/Y.v5e5Zny",
+      "nome": "Romario",
+      "permissoes": "admin",
+      "id": 7
+    },
+    {
+      "email": "palmeiras@gmail.com",
+      "password": "$2a$10$oDPh/L90NrQrFBQhLa8uYeb2sXGsw08fihTwXUd0dptFbtLj6Mb.K",
+      "nome": "palmeiras",
+      "permissoes": "admin",
+      "id": 8
+    },
+    {
+      "email": "palmeiras12@gmail.com",
+      "password": "$2a$10$o9cTOjBP74.Gz5kIP/kLde2jFETEDvfBOFiiqsVOeQaPR3ymU2l/q",
+      "nome": "palmeiras12 ",
+      "permissoes": "colaborador",
+      "id": 9
+    }
+  ]
+}

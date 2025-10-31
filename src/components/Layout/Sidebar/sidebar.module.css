@@ -1,0 +1,26 @@
+.sidebar{
+    background-color: dimgray;
+    width: 150px;
+    height: calc(100vh - 60px);
+    color: #fff;
+    box-sizing: border-box;
+    position: fixed;
+    top: 60px;
+    left: 0;
+}
+
+.sidebar nav ul li {
+    margin-top: 20px;
+}
+
+.sidebar nav ul li a {
+    color: burlywood;
+    text-decoration: none;
+    display: block;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.sidebar nav ul li a:hover {
+    background-color: #575757;
+}
